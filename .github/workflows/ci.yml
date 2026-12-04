@@ -67,7 +67,7 @@ jobs:
   dependencies:
     runs-on: ubuntu-latest
     container:
-      image: fedora:44  # CURRENT DEVELOPMENT ENVIRONMENT
+      image: fedora:45  # CURRENT DEVELOPMENT ENVIRONMENT
     steps:
       - name: Install git for checkout action
         run: dnf install -y git
@@ -103,9 +103,9 @@ jobs:
   general_checks:
     uses: stratis-storage/github-actions/.github/workflows/reusable_general.yml@master
     with:
-      fedora-container-image-number: 44  # CURRENT DEVELOPMENT ENVIRONMENT
+      fedora-container-image-number: 45  # CURRENT DEVELOPMENT ENVIRONMENT
 
   commit-checks:
     uses: stratis-storage/github-actions/.github/workflows/commits.yml@master
     with:
-      fedora-container-image-number: 44  # CURRENT DEVELOPMENT ENVIRONMENT
+      fedora-container-image-number: 45  # CURRENT DEVELOPMENT ENVIRONMENT
